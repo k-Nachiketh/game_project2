@@ -1,0 +1,65 @@
+body{
+    background-color:lightslategray;
+   
+}
+h1{
+    background-color: aqua;
+    color: blue;
+    padding:5px;
+    text-align: center;
+}
+.choices{
+ display: flex;
+ justify-content: center;
+ text-align: center;
+ padding: 3rem;
+ gap:2rem;
+ 
+}
+.choice:hover{
+    opacity: 0.5;
+   cursor: pointer;
+   background-color: crimson;
+
+}
+
+.score-board{
+ display: flex;
+ justify-content: center;
+ text-align: center;
+ padding: 3rem;
+ gap:2rem;
+ color: blue;
+
+}
+#user-score{
+    font-size: 2rem;
+    background-color: green;
+    color: aliceblue;
+}
+
+#com-score{
+    font-size: 2rem;
+     background-color: green;
+         color: aliceblue;
+}
+.message{
+    justify-content: center;
+    align-items: center;
+}
+#msg{
+    margin-left: 25rem;
+    display: inline;
+   font-size: 1rem;
+   background-color: blue;
+   padding: 1rem;
+   border-radius: 2rem;
+  
+}
+.gamechoice{
+    margin-top: 5rem;
+    padding:2reM;
+    background-color:red ;
+    text-align: center;
+    color: azure;
+}
